@@ -1,0 +1,39 @@
+{
+  "name": "social-link-meta",
+  "version": "1.0.0",
+  "description": "Zero-dependency URL classifier, metadata extractor (oEmbed + Open Graph), and embed URL resolver for YouTube, Facebook, TikTok, and web links.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./types/index.d.ts",
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "metadata",
+    "oembed",
+    "open-graph",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "unfurl",
+    "embed",
+    "zero-dependency"
+  ],
+  "author": "Llein-Dev",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
